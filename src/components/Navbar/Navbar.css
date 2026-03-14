@@ -1,0 +1,31 @@
+.nav-wrapper {
+    width: 100%;
+    background-color: var(--main-0-color);
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+}
+
+nav {
+    width: 100%;
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo h1 {
+    font: var(--bold-type-32);
+    color: var(--main-500-color);
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.account-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
